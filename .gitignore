@@ -5,3 +5,7 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+names.txt
+log.txt
+cities.json
+data.txt
